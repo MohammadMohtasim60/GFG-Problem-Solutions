@@ -17,8 +17,8 @@ public:
         int a = 0, b = 1;
         ans.push_back(a);
         if (n == 1) return ans;
-        
         ans.push_back(b);
+        
         for (int i = 2; i < n; i++) {
             int c = a + b;
             ans.push_back(c);
@@ -31,6 +31,6 @@ public:
 
 int main() {
     Solution obj;
-    obj.display(obj.fibonacciNumbers(15));
+    obj.display(obj.fibonacciNumbers(2));
     return 0;
 }
